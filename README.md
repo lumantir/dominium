@@ -1,4 +1,4 @@
-<p align="center"><img src="dominium/.claude-plugin/icon.png" width="96" alt="Lumantir"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/lumantir/.github/main/assets/olho.gif" width="96" alt="Lumantir"></p>
 
 <h1 align="center">Dominium</h1>
 <p align="center"><b>Who owns your AI: data, route, machine, exit and control.</b><br>A skill for Claude, by Lumantir.</p>
