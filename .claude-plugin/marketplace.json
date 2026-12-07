@@ -1,0 +1,12 @@
+{
+  "name": "lumantir-dominium",
+  "description": "Dominium for Claude, by Lumantir: who owns your AI",
+  "owner": { "name": "Lumantir", "url": "https://lumantir.com" },
+  "plugins": [
+    {
+      "name": "dominium",
+      "source": "./dominium",
+      "description": "Review any AI plan, vendor or agent and see where your institution loses control of its data, decisions and know-how. Scorecard, verdict per workload and a dated plan."
+    }
+  ]
+}

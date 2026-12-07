@@ -1,0 +1,14 @@
+{
+  "name": "dominium",
+  "displayName": "Dominium",
+  "version": "1.0.0",
+  "description": "Review any AI plan, vendor or agent and see where your institution loses control of its data, decisions and know-how. Scorecard, verdict per workload and a dated plan. English and Portuguese.",
+  "author": { "name": "Lumantir", "url": "https://lumantir.com" },
+  "homepage": "https://github.com/lumantir/dominium",
+  "repository": "https://github.com/lumantir/dominium",
+  "documentationUrl": "https://github.com/lumantir/dominium#readme",
+  "supportUrl": "https://lumantir.com/en/contact/",
+  "privacyPolicyUrl": "https://lumantir.com/en/privacy",
+  "license": "MIT",
+  "keywords": ["ai-governance", "data-ownership", "vendor-lock-in", "data-protection", "lgpd", "gdpr", "ai-agents", "audit", "skill"]
+}
